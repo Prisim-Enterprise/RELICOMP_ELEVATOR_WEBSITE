@@ -47,16 +47,16 @@ export function FAQSection({
             </AccordionTrigger>
             {/* forceMount keeps every answer in the server HTML, so crawlers that do
                 not run JavaScript (most AI crawlers) can read it and the
-                `.faq-answer` speakable selector resolves. The grid-rows
-                transition keeps the open/close animation; `invisible` keeps
-                closed answers out of the tab order and away from screen readers. */}
-            <AccordionPrimitive.Content
-              forceMount
-              className="grid text-sm transition-[grid-template-rows,visibility] duration-200 ease-out data-[state=closed]:invisible data-[state=closed]:grid-rows-[0fr] data-[state=open]:grid-rows-[1fr]"
-            >
-              <div className="min-h-0 overflow-hidden">
-                <div className="faq-answer pb-4 leading-relaxed text-muted-foreground">
-                  <RichText text={faq.answer} />
+                `.faq-answer` speakable selector resolves. The transition sits on
+                an inner element because Radix zeroes transition-duration on its
+                own Content node while measuring. `invisible` keeps closed answers
+                out of the tab order and away from screen readers. */}
+            <AccordionPrimitive.Content forceMount className="group/faq text-sm">
+              <div className="grid grid-rows-[1fr] transition-[grid-template-rows,visibility] duration-200 ease-out group-data-[state=closed]/faq:invisible group-data-[state=closed]/faq:grid-rows-[0fr]">
+                <div className="min-h-0 overflow-hidden">
+                  <div className="faq-answer pb-4 leading-relaxed text-muted-foreground">
+                    <RichText text={faq.answer} />
+                  </div>
                 </div>
               </div>
             </AccordionPrimitive.Content>
