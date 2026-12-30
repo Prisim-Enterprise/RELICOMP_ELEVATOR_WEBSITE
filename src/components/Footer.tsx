@@ -24,7 +24,8 @@ const Footer = () => {
             <Image
               src={relicompLogo}
               alt="Relicomp Elevators"
-              sizes="64px"
+              width={45}
+              height={64}
               className="mb-6 h-16 w-auto brightness-20"
             />
             <p className="text-gray-400 text-sm leading-relaxed mb-6">

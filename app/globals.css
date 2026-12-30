@@ -89,12 +89,14 @@ All colors MUST be HSL.
   }
 }
 
-@layer utilities {
-  /* Brand red on a 10% red tint is only ~4:1. Darken the text, not the brand. */
-  .bg-primary\/10.text-primary {
-    color: hsl(0 72% 42%);
-  }
+/* Brand red on a 10% red tint is only ~4:1. Darken the text, not the brand.
+   Kept out of @layer so Tailwind does not generate variants of it; :where()
+   keeps specificity low so hover: text colours still win. */
+.bg-primary\/10:where(.text-primary) {
+  color: hsl(0 72% 42%);
+}
 
+@layer utilities {
   .glass-card {
     @apply bg-glass-bg/40 backdrop-blur-xl border border-glass-border rounded-3xl;
     box-shadow: var(--shadow-glass);

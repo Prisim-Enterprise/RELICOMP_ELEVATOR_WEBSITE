@@ -121,7 +121,7 @@ export const commercialOffices: IndustryPageContent = {
  seo: {
  title: "Commercial Elevators for Offices",
  description:
- "Commercial elevator solutions for offices: sizing, passenger lifts, service cars, MRL options, AMC and modernization.",
+ "Commercial elevator solutions for offices: sizing, passenger lifts, service cars, MRL options, lift AMC and modernization.",
  canonicalPath: "/industries/commercial-offices",
  ogImage: "/og/default.png",
  keywords: [

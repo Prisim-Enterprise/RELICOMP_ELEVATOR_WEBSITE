@@ -138,7 +138,7 @@ export const apartmentsResidential: IndustryPageContent = {
  seo: {
  title: "Lifts for Apartments & Residential",
  description:
- "Lift for apartment projects: sizing, MRL and passenger options, small-core designs and AMC for RWAs. Free consultation.",
+ "Lift for apartment projects: sizing, MRL and passenger options, small-core designs and lift AMC for RWAs. Free consultation.",
  canonicalPath: "/industries/apartments-residential",
  ogImage: "/og/default.png",
  keywords: [

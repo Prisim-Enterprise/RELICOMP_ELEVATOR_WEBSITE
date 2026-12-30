@@ -100,7 +100,8 @@ const Header = () => {
             <Image
               src={solid ? relicompLogo : relicompLogoWhite}
               alt="Relicomp Elevators"
-              sizes="64px"
+              width={56}
+              height={80}
               loading="eager"
               className={`h-14 w-auto max-h-20 transition-opacity duration-300 md:h-16 lg:h-20 ${
                 solid ? "" : "drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]"

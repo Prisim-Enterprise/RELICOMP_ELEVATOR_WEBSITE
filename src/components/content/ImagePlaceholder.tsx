@@ -41,8 +41,8 @@ export function ImagePlaceholder({
         <Image
           src={src}
           alt={alt}
-          fill
-          className="object-cover"
+          {...(typeof src === "string" ? { fill: true } : {})}
+          className="absolute inset-0 h-full w-full object-cover"
           sizes={sizes}
           priority={priority}
         />
