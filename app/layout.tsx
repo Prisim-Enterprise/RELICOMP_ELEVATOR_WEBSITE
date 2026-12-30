@@ -63,7 +63,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head />
+      <head>
+        <link rel="llms" type="text/plain" href="/llms.txt" />
+      </head>
       <body>
         {process.env.NODE_ENV === "production" ? (
           <style dangerouslySetInnerHTML={{ __html: inlinedCss }} />

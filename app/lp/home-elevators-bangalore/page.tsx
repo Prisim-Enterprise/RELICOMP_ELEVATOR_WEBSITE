@@ -124,7 +124,7 @@ export default function HomeElevatorsBangalorePage() {
 
   return (
     <>
-      <JsonLd data={buildOrganizationJsonLd()} />
+      <JsonLd data={buildOrganizationJsonLd({ showsRating: true })} />
       <JsonLd data={buildLocalBusinessLd()} />
       <JsonLd data={buildProductLd()} />
       {faqLd && <JsonLd data={faqLd} />}

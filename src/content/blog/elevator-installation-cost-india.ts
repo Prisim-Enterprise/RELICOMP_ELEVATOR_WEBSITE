@@ -146,7 +146,7 @@ export const elevatorInstallationCostIndia: BlogPostContent = {
     },
     {
       type: "paragraph",
-      text: "Installation is not only a commercial exercise, and the rules are worth knowing because they constrain what a cheap quote can legitimately omit. Three rulebooks apply in different places: the Bureau of Indian Standards IS 14665 series governs the machine, its erection and its testing; the National Building Code of India 2016, Part 8, Section 5 governs the shaft, the lobby and the building's fire-safety provisions; and in Karnataka the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 governs permission to erect and the licence to operate.",
+      text: "Installation is not only a commercial exercise, and the rules are worth knowing because they constrain what a cheap quote can legitimately omit. Three rulebooks apply in different places: the [Bureau of Indian Standards](https://www.bis.gov.in/) IS 14665 series governs the machine, its erection and its testing; the National Building Code of India 2016, Part 8, Section 5 governs the shaft, the lobby and the building's fire-safety provisions; and in Karnataka the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 governs permission to erect and the licence to operate.",
     },
     {
       type: "paragraph",

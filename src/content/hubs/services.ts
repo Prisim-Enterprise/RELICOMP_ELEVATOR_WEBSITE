@@ -123,7 +123,7 @@ export const servicesHubSeo: HubSeoContent = {
     },
     {
       type: "paragraph",
-      text: "Three rulebooks apply to a lift in different places, and knowing which is which tells you what a cheap quote cannot legitimately leave out. The Bureau of Indian Standards IS 14665 series governs the machine, its erection and its testing. The National Building Code of India 2016, Part 8, Section 5 governs the shaft, the lobby and the building’s fire-safety provisions. In Karnataka, the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 governs permission to erect and the licence to operate. The machine, the building, and the licence: full detail is on the [elevator installation](/services/elevator-installation) page.",
+      text: "Three rulebooks apply to a lift in different places, and knowing which is which tells you what a cheap quote cannot legitimately leave out. The [Bureau of Indian Standards](https://www.bis.gov.in/) IS 14665 series governs the machine, its erection and its testing. The National Building Code of India 2016, Part 8, Section 5 governs the shaft, the lobby and the building’s fire-safety provisions. In Karnataka, the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 governs permission to erect and the licence to operate. The machine, the building, and the licence: full detail is on the [elevator installation](/services/elevator-installation) page.",
     },
     {
       type: "heading",

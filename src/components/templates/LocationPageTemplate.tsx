@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import { LastReviewed } from "@/components/content/LastReviewed";
 import Footer from "@/components/Footer";
 import { PageBreadcrumbs } from "@/components/seo/PageBreadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -235,6 +236,7 @@ export function LocationPageTemplate({ content }: LocationPageTemplateProps) {
             variant="banner"
           />
         </div>
+        <LastReviewed />
       </main>
 
       <Footer />

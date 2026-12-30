@@ -90,7 +90,7 @@ export const mysore: LocationPageContent = {
  },
  {
  type: "paragraph",
- text: "Mysuru installations fall under the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012, which has applied statewide since 20 January 2015 and was amended in 2025. It requires that a lift be purchased from a company on the roll of the Chief Inspector of Lifts, Escalators and Passenger Conveyors, and that the installation be licensed before it carries passengers. Equipment is separately governed by the BIS IS 14665 series, and shaft and building provisions by the National Building Code of India 2016, Part 8 Section 5, as adopted into local bye-laws. Ask for the registration position of any supplier you shortlist in Mysuru, not only their price.",
+ text: "Mysuru installations fall under the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012, which has applied statewide since 20 January 2015 and was amended in 2025. It requires that a lift be purchased from a company on the roll of the [Chief Inspector of Lifts, Escalators and Passenger Conveyors](https://ksei.karnataka.gov.in/), and that the installation be licensed before it carries passengers. Equipment is separately governed by the BIS IS 14665 series, and shaft and building provisions by the National Building Code of India 2016, Part 8 Section 5, as adopted into local bye-laws. Ask for the registration position of any supplier you shortlist in Mysuru, not only their price.",
  },
  {
  type: "heading",

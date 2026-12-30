@@ -1,8 +1,8 @@
 "use client";
 
+import * as AccordionPrimitive from "@radix-ui/react-accordion";
 import {
   Accordion,
-  AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
@@ -45,20 +45,21 @@ export function FAQSection({
             >
               {faq.question}
             </AccordionTrigger>
-            {/* NOTE (SEO): Radix mounts this content only once a visitor opens
-                the item, so `.faq-answer` elements are not in the server-rendered
-                HTML and the `.faq-answer` selector in our SpeakableSpecification
-                resolves to nothing until then. That is accepted here: every FAQ
-                answer is already published in full in the FAQPage JSON-LD on the
-                same page, which is what search and answer engines consume. Adding
-                `forceMount` does put the text in the HTML, but Radix then stops
-                applying `hidden`, so answers render expanded unless the closed
-                state is also hidden in CSS - which costs the expand/collapse
-                animation site-wide. Not worth it for a duplicate of data the
-                JSON-LD already carries. */}
-            <AccordionContent className="faq-answer leading-relaxed text-muted-foreground">
-              <RichText text={faq.answer} />
-            </AccordionContent>
+            {/* forceMount keeps every answer in the server HTML, so crawlers that do
+                not run JavaScript (most AI crawlers) can read it and the
+                `.faq-answer` speakable selector resolves. The grid-rows
+                transition keeps the open/close animation; `invisible` keeps
+                closed answers out of the tab order and away from screen readers. */}
+            <AccordionPrimitive.Content
+              forceMount
+              className="grid text-sm transition-[grid-template-rows,visibility] duration-200 ease-out data-[state=closed]:invisible data-[state=closed]:grid-rows-[0fr] data-[state=open]:grid-rows-[1fr]"
+            >
+              <div className="min-h-0 overflow-hidden">
+                <div className="faq-answer pb-4 leading-relaxed text-muted-foreground">
+                  <RichText text={faq.answer} />
+                </div>
+              </div>
+            </AccordionPrimitive.Content>
           </AccordionItem>
         ))}
       </Accordion>

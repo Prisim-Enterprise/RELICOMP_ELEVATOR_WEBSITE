@@ -129,7 +129,7 @@ export const elevatorInstallation: ServicePageContent = {
  },
  {
  type: "paragraph",
- text: "Three separate rulebooks govern a passenger lift in Karnataka, and they do different jobs. The Bureau of Indian Standards IS 14665 series covers the equipment itself: Part 1 sets outline dimensions, Part 2 is the code of practice for installation, operation and maintenance, Part 3 covers safety rules, Part 4 specifies components such as buffers, guide rails, safety gears and governors, and Part 5 is the inspection manual. The series was drafted by the Lift and Escalators Sectional Committee (ETD 25) and aligned with the European EN 81 norms.",
+ text: "Three separate rulebooks govern a passenger lift in Karnataka, and they do different jobs. The [Bureau of Indian Standards](https://www.bis.gov.in/) IS 14665 series covers the equipment itself: Part 1 sets outline dimensions, Part 2 is the code of practice for installation, operation and maintenance, Part 3 covers safety rules, Part 4 specifies components such as buffers, guide rails, safety gears and governors, and Part 5 is the inspection manual. The series was drafted by the Lift and Escalators Sectional Committee (ETD 25) and aligned with the European EN 81 norms.",
  },
  {
  type: "paragraph",
@@ -137,7 +137,7 @@ export const elevatorInstallation: ServicePageContent = {
  },
  {
  type: "paragraph",
- text: "Finally, the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 (Karnataka Act No. 9 of 2013, in force from 20 January 2015 and amended in 2025) governs permission to operate. It requires that lifts be bought from a company on the roll of the Chief Inspector of Lifts, Escalators and Passenger Conveyors, and that the installation be licensed before use. Ask any supplier for their registration position under this Act before signing: it is the single check most owners skip.",
+ text: "Finally, the Karnataka Lifts, Escalators and Passenger Conveyors Act, 2012 (Karnataka Act No. 9 of 2013, in force from 20 January 2015 and amended in 2025) governs permission to operate. It requires that lifts be bought from a company on the roll of the [Chief Inspector of Lifts, Escalators and Passenger Conveyors](https://ksei.karnataka.gov.in/), and that the installation be licensed before use. Ask any supplier for their registration position under this Act before signing: it is the single check most owners skip.",
  },
  {
  type: "callout",

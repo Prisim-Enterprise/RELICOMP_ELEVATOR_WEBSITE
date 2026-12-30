@@ -92,8 +92,14 @@ export function buildReviewsJsonLd(): JsonLdObject[] {
  }));
 }
 
-export function buildOrganizationJsonLd(): JsonLdObject {
- const rating = buildAggregateRatingJsonLd();
+/**
+ * `showsRating`: set only on pages that visibly display the Google rating.
+ * Google requires marked-up ratings to be visible on the same page.
+ */
+export function buildOrganizationJsonLd(
+ opts: { showsRating?: boolean } = {}
+): JsonLdObject {
+ const rating = opts.showsRating ? buildAggregateRatingJsonLd() : null;
 
  return {
  "@context": "https://schema.org",
@@ -142,8 +148,10 @@ export function buildOrganizationJsonLd(): JsonLdObject {
  * surfaced for brand and "near me" queries. Coordinates come from the Google
  * Business Profile place link in `branches.bangalore.mapUrl`.
  */
-export function buildHeadOfficeLocalBusinessJsonLd(): JsonLdObject {
- const rating = buildAggregateRatingJsonLd();
+export function buildHeadOfficeLocalBusinessJsonLd(
+ opts: { showsRating?: boolean } = {}
+): JsonLdObject {
+ const rating = opts.showsRating ? buildAggregateRatingJsonLd() : null;
 
  return {
  "@context": "https://schema.org",
@@ -165,6 +173,7 @@ export function buildHeadOfficeLocalBusinessJsonLd(): JsonLdObject {
  longitude: branches.bangalore.geo.longitude,
  },
  hasMap: branches.bangalore.mapUrl,
+ openingHours: `Mo-Sa ${openingHours.opens}-${openingHours.closes}`,
  openingHoursSpecification: openingHoursSpec(),
  areaServed: [
  { "@type": "State", name: "Karnataka" },
@@ -370,8 +379,6 @@ export function buildLocalBusinessJsonLd(
  const url = absoluteUrl(location.seo.canonicalPath);
  const branchProof = location.localProof.find((p) => p.kind === "branch");
 
- const rating = buildAggregateRatingJsonLd();
-
  const data: JsonLdObject = {
  "@context": "https://schema.org",
  "@type": "LocalBusiness",
@@ -384,6 +391,7 @@ export function buildLocalBusinessJsonLd(
  logo: absoluteUrl(brand.logoPath),
  priceRange: "$$",
  currenciesAccepted: "INR",
+ openingHours: `Mo-Sa ${openingHours.opens}-${openingHours.closes}`,
  openingHoursSpecification: openingHoursSpec(),
  areaServed: location.areaServed.map((name) => ({
  "@type": "City",
@@ -391,7 +399,6 @@ export function buildLocalBusinessJsonLd(
  })),
  sameAs: Object.values(socialLinks).filter(Boolean),
  parentOrganization: { "@id": ORG_ID },
- ...(rating ? { aggregateRating: rating } : {}),
  };
 
  if (location.hasVerifiedBranch && branchProof?.kind === "branch") {

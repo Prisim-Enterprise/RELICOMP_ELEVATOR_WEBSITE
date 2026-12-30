@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
+import { LastReviewed } from "@/components/content/LastReviewed";
 import Footer from "@/components/Footer";
 import { PageBreadcrumbs } from "@/components/seo/PageBreadcrumbs";
 import { ImagePlaceholder } from "@/components/content/ImagePlaceholder";
@@ -116,6 +117,7 @@ export default function IndustriesHubPage() {
         </section>
 
         <HubSeoSection content={industriesHubSeo} slug="industries-hub" muted />
+        <LastReviewed />
       </main>
       <Footer />
       {faqLd ? <JsonLd data={faqLd} /> : null}

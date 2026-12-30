@@ -25,9 +25,9 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={buildOrganizationJsonLd()} />
+      <JsonLd data={buildOrganizationJsonLd({ showsRating: true })} />
       <JsonLd data={buildWebSiteJsonLd()} />
-      <JsonLd data={buildHeadOfficeLocalBusinessJsonLd()} />
+      <JsonLd data={buildHeadOfficeLocalBusinessJsonLd({ showsRating: true })} />
       <JsonLd
         data={buildWebPageJsonLd({
           path: "/",
