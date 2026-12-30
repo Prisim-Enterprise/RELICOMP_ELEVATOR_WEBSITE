@@ -46,7 +46,9 @@ const ParallaxHero = ({ children, className = "" }: ParallaxHeroProps) => {
           src={hero}
           alt="Relicomp elevator installation"
           priority
-          sizes="100vw"
+          // The 2:1 photo covers a full-height hero, so on tall screens its drawn
+          // width follows the viewport height. 100vw alone would look blurry.
+          sizes="(max-aspect-ratio: 2/1) 200vh, 100vw"
           className="h-full w-full object-cover"
         />
       </div>
