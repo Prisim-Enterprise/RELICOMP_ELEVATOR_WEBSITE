@@ -15,6 +15,7 @@ const ThankYou = () => {
   return (
     <div className="min-h-screen">
       <Header />
+      <main id="main-content">
 
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center justify-center bg-gradient-to-br from-charcoal via-secondary to-black text-white pt-32 pb-16">
@@ -166,6 +167,7 @@ const ThankYou = () => {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

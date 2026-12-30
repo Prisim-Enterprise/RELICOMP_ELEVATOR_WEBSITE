@@ -1,6 +1,7 @@
 import {
   Table,
   TableBody,
+  TableCaption,
   TableCell,
   TableHead,
   TableHeader,
@@ -31,6 +32,7 @@ export function AMCComparisonTable({
       </h2>
       <div className="rounded-lg border border-border overflow-hidden">
         <Table>
+        <TableCaption className="sr-only">{title}</TableCaption>
           <TableHeader>
             <TableRow className="bg-muted/50">
               {columns.map((col) => (

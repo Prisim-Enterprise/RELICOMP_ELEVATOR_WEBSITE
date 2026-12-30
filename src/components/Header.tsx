@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
@@ -96,11 +97,11 @@ const Header = () => {
             href="/"
             className="ml-2 flex items-center space-x-2 md:ml-4 md:space-x-4 lg:ml-8 xl:ml-12"
           >
-            <img
-              src={solid ? relicompLogo.src : relicompLogoWhite.src}
+            <Image
+              src={solid ? relicompLogo : relicompLogoWhite}
               alt="Relicomp Elevators"
-              width={160}
-              height={80}
+              sizes="64px"
+              loading="eager"
               className={`h-14 w-auto max-h-20 transition-opacity duration-300 md:h-16 lg:h-20 ${
                 solid ? "" : "drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]"
               }`}

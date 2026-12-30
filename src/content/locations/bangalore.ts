@@ -260,7 +260,7 @@ export const bangalore: LocationPageContent = {
  seo: {
  title: "Lift Companies in Bangalore",
  description:
- "Lift companies in Bangalore: Relicomp makes and installs home lifts, hydraulic and goods lifts, plus AMC. Vijayanagar HQ, Magadi factory.",
+ "Lift companies in Bangalore: Relicomp makes and installs home, hydraulic and goods lifts, plus AMC. Factory in Magadi.",
  canonicalPath: "/locations/bangalore",
  ogImage: "/og/default.png",
  keywords: [

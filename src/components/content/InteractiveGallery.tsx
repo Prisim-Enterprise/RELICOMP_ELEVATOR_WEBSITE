@@ -30,8 +30,8 @@ export function InteractiveGallery({ slides, className }: InteractiveGalleryProp
           <Image
             src={current.src}
             alt={current.alt ?? current.label}
-            fill
-            className="object-contain transition-opacity duration-300"
+            {...(typeof current.src === "string" ? { fill: true } : {})}
+            className="absolute inset-0 h-full w-full object-contain transition-opacity duration-300"
             sizes="(max-width: 1024px) 100vw, 50vw"
             priority={active === 0}
           />
@@ -65,7 +65,7 @@ export function InteractiveGallery({ slides, className }: InteractiveGalleryProp
               type="button"
               role="tab"
               aria-selected={isActive}
-              aria-label={`Show ${slide.label}`}
+              aria-label={slide.label}
               onClick={() => setActive(i)}
               className={cn(
                 "group flex min-w-[5.25rem] max-w-[7.5rem] shrink-0 flex-col overflow-hidden rounded-xl text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:min-w-[6rem]",
@@ -89,9 +89,9 @@ export function InteractiveGallery({ slides, className }: InteractiveGalleryProp
                     // screen readers, so this does not double-announce.
                     src={slide.src}
                     alt={slide.alt ?? slide.label}
-                    fill
+                    {...(typeof slide.src === "string" ? { fill: true } : {})}
                     className={cn(
-                      "object-cover transition-opacity",
+                      "absolute inset-0 h-full w-full object-cover transition-opacity",
                       isActive ? "opacity-100" : "opacity-90 group-hover:opacity-100"
                     )}
                     sizes="96px"
@@ -109,6 +109,7 @@ export function InteractiveGallery({ slides, className }: InteractiveGalleryProp
                   </span>
                 )}
                 <span
+                  aria-hidden
                   className={cn(
                     "absolute left-1.5 top-1.5 flex h-5 min-w-5 items-center justify-center rounded-md px-1 text-[10px] font-bold tabular-nums",
                     isActive

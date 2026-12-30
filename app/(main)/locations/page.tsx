@@ -29,7 +29,7 @@ export function generateMetadata(): Metadata {
   return buildStaticPageMetadata({
     title: "Service Locations in South India",
     description:
-      "Relicomp elevator service across Karnataka & Tamil Nadu: Bangalore, Mysore and regional cities for home lifts, installation and AMC.",
+      "Elevator service across Karnataka & Tamil Nadu: Bangalore, Mysore and regional cities for home lifts, installation and AMC.",
     path: "/locations",
   });
 }
@@ -51,7 +51,7 @@ export default function LocationsHubPage() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={[

@@ -60,7 +60,7 @@ export function BlogPostTemplate({ content }: BlogPostTemplateProps) {
       <JsonLd data={articleLd} />
       {faqLd && <JsonLd data={faqLd} />}
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <article>
           {/* Plain editorial header  -  no dark PageHero textures on post pages */}
           <header className="border-b border-border bg-background pt-28">

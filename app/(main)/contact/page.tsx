@@ -17,7 +17,7 @@ export const dynamic = "force-dynamic";
 // Title omits the brand: the root layout template appends "| Relicomp Elevators".
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Contact Us",
-  description: `Talk to Relicomp Elevators. Head office in Bangalore, branches in Mysuru & Jigani. Free site visit and expert advice. Call ${brand.phoneDisplay}.`,
+  description: `Talk to Relicomp Elevators: head office in Bangalore, branches in Mysuru & Jigani. Free site visit and advice. Call ${brand.phoneDisplay}.`,
   path: "/contact",
 });
 

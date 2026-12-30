@@ -32,7 +32,7 @@ export function generateMetadata(): Metadata {
   return buildStaticPageMetadata({
     title: "Elevator Services & Lift AMC",
     description:
-      "Relicomp elevator services: installation, custom manufacturing, lift AMC and modernization across Bangalore, Karnataka & Tamil Nadu. Free survey.",
+      "Elevator installation, custom manufacturing, lift AMC and modernization across Bangalore, Karnataka & Tamil Nadu. Free survey.",
     path: "/services",
   });
 }
@@ -60,7 +60,7 @@ export default function ServicesHubPage() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={[

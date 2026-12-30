@@ -479,20 +479,28 @@ export function buildBlogPostingJsonLd(post: BlogPostContent): JsonLdObject {
  return {
  "@context": "https://schema.org",
  "@type": "BlogPosting",
+ "@id": `${url}#article`,
  headline: post.h1,
+ image: absoluteUrl(
+ typeof post.heroImage === "string"
+ ? post.heroImage
+ : post.heroImage?.src ?? post.seo.ogImage ?? "/og/default.png"
+ ),
  description: post.seo.description,
  datePublished: post.publishedAt,
  dateModified: post.updatedAt ?? post.publishedAt,
  author: {
  "@type": "Organization",
+ "@id": ORG_ID,
  name: post.author || SITE_NAME,
  },
  publisher: {
  "@type": "Organization",
+ "@id": ORG_ID,
  name: SITE_NAME,
  url: SITE_URL,
  },
- mainEntityOfPage: url,
+ mainEntityOfPage: { "@type": "WebPage", "@id": url },
  url,
  inLanguage: "en-IN",
  };

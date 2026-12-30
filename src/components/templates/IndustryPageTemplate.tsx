@@ -122,7 +122,7 @@ export function IndustryPageTemplate({ content }: IndustryPageTemplateProps) {
       <JsonLd data={serviceLd} />
       {faqLd && <JsonLd data={faqLd} />}
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={breadcrumbs}

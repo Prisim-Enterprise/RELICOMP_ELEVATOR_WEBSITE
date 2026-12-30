@@ -24,7 +24,7 @@ All colors MUST be HSL.
     --secondary-foreground: 0 0% 98%;
 
     --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
+    --muted-foreground: 0 0% 41%;
 
     --accent: 0 72% 51%;
     --accent-foreground: 0 0% 100%;
@@ -90,6 +90,11 @@ All colors MUST be HSL.
 }
 
 @layer utilities {
+  /* Brand red on a 10% red tint is only ~4:1. Darken the text, not the brand. */
+  .bg-primary\/10.text-primary {
+    color: hsl(0 72% 42%);
+  }
+
   .glass-card {
     @apply bg-glass-bg/40 backdrop-blur-xl border border-glass-border rounded-3xl;
     box-shadow: var(--shadow-glass);

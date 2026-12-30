@@ -1,6 +1,7 @@
 import {
  Table,
  TableBody,
+  TableCaption,
  TableCell,
  TableHead,
  TableHeader,
@@ -26,6 +27,7 @@ export function PriceRangeTable({
  {title}
  </h2>
  <Table>
+        <TableCaption className="sr-only">{title}</TableCaption>
  <TableHeader>
  <TableRow>
  <TableHead>Configuration</TableHead>

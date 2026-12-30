@@ -100,7 +100,7 @@ const StickyScrollReveal: React.FC<StickyScrollRevealProps> = ({ items }) => {
               className={`transition-all duration-500 will-change-transform ${
                 activeIndex === index
                   ? "opacity-100 scale-100 translate-x-0"
-                  : "opacity-40 scale-95 translate-x-[-4px]"
+                  : "scale-95 translate-x-[-4px]"
               }`}
             >
               <div className={`glass-card border rounded-2xl overflow-hidden transition-all duration-500 ${

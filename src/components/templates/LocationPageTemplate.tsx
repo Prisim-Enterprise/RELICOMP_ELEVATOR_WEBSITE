@@ -148,7 +148,7 @@ export function LocationPageTemplate({ content }: LocationPageTemplateProps) {
       <JsonLd data={localLd} />
       {faqLd && <JsonLd data={faqLd} />}
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={breadcrumbs}

@@ -316,7 +316,7 @@ export const hydraulicElevators: ProductPageContent = {
     seo: {
         title: "Hydraulic Lifts for Homes",
         description:
-            "Hydraulic lifts for homes and low-rise buildings. Smooth residential elevators, size guidance and survey-led pricing from a Bangalore maker.",
+            "Hydraulic lifts for homes and low-rise buildings: smooth rides, size guidance and survey-led pricing from a Bangalore maker.",
         canonicalPath: "/products/hydraulic-elevators",
         ogImage: "/og/default.png",
         keywords: [

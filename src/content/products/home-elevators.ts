@@ -363,7 +363,7 @@ export const homeElevators: ProductPageContent = {
     seo: {
         title: "Home Elevators & Lifts in Bangalore",
         description:
-            "Home elevators for villas & residences: 2–4 person options, size guidance, installation by a manufacturer. Bangalore & South India. Free site survey & quote.",
+            "Home elevators for villas & residences: 2–4 person options, size guidance and installation by the manufacturer. Free site survey.",
         canonicalPath: "/products/home-elevators",
         ogImage: "/og/default.png",
         keywords: [

@@ -9,7 +9,7 @@ import { buildFaqJsonLd, buildWebPageJsonLd } from "@/lib/seo/jsonld";
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Elevator Projects Portfolio",
   description:
-    "Elevator projects across Karnataka & Tamil Nadu: villa home lifts, apartment and hospital passenger elevators, hotels and industrial goods lifts. 600+ installs.",
+    "Elevator projects across Karnataka & Tamil Nadu: villa home lifts, apartment, hospital and hotel elevators, and goods lifts.",
   path: "/projects",
 });
 export default function ProjectsPage() {

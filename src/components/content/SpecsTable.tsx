@@ -1,6 +1,7 @@
 import {
   Table,
   TableBody,
+  TableCaption,
   TableCell,
   TableHead,
   TableHeader,
@@ -22,6 +23,7 @@ export function SpecsTable({ rows, title = "Specifications" }: SpecsTableProps) 
         {title}
       </h2>
       <Table>
+        <TableCaption className="sr-only">{title}</TableCaption>
         <TableHeader>
           <TableRow>
             <TableHead>Specification</TableHead>

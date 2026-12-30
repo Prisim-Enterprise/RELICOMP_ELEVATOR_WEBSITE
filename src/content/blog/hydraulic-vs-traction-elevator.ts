@@ -310,7 +310,7 @@ export const hydraulicVsTractionElevator: BlogPostContent = {
   seo: {
     title: "Hydraulic vs Traction Elevator",
     description:
-      "Traction elevator vs hydraulic compared on headroom, pit, speed, travel and energy, with MRL in between. Five facts that decide your drive.",
+      "Traction elevator vs hydraulic compared on headroom, pit, speed, travel and energy, with MRL in between. Five deciding facts.",
     canonicalPath: "/blog/hydraulic-vs-traction-elevator",
     ogImage: "/og/default.png",
     keywords: [

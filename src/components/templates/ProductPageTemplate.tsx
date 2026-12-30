@@ -69,7 +69,7 @@ export function ProductPageTemplate({ content }: ProductPageTemplateProps) {
       <JsonLd data={webPageLd} />
       {faqLd && <JsonLd data={faqLd} />}
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero fillViewport innerClassName="max-w-7xl pb-10 pt-4">
           <PageBreadcrumbs
             items={breadcrumbs}

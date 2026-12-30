@@ -239,7 +239,7 @@ export const elevatorInstallation: ServicePageContent = {
  seo: {
  title: "Elevator Installation Services",
  description:
- "Elevator installation for home lifts, passenger & goods elevators. 6-step process, cost factors, Bangalore crews. Manufacturer install + AMC. Free survey.",
+ "Elevator installation for home, passenger & goods lifts by the manufacturer. 6-step process, cost factors and AMC. Free survey.",
  canonicalPath: "/services/elevator-installation",
  ogImage: "/og/default.png",
  keywords: [

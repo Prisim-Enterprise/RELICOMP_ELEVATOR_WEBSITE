@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Elevator Company in Bangalore & Mysore",
   description:
-    "Elevator manufacturer in Bangalore & Mysore. Home lifts, MRL, traction, hydraulic and goods lifts. 16+ years, 600+ installs. Free site survey.",
+    "Elevator manufacturer in Bangalore & Mysore: home, MRL, hydraulic and goods lifts. 16+ years, 600+ installs. Free site survey.",
   path: "/",
 });
 

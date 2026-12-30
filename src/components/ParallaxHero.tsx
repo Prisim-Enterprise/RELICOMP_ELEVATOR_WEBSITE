@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 import hero from "@/assets/hero.webp";
 
 interface ParallaxHeroProps {
@@ -41,13 +42,11 @@ const ParallaxHero = ({ children, className = "" }: ParallaxHeroProps) => {
   return (
     <div ref={heroRef} className={`relative overflow-hidden ${className}`}>
       <div ref={imageRef} className="absolute inset-0">
-        <img
-          src={hero.src}
+        <Image
+          src={hero}
           alt="Relicomp elevator installation"
-          width={hero.width}
-          height={hero.height}
-          fetchPriority="high"
-          decoding="async"
+          priority
+          sizes="100vw"
           className="h-full w-full object-cover"
         />
       </div>

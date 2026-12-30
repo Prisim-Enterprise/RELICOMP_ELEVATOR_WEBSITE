@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { Button } from "@/components/ui/button";
@@ -135,6 +136,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Header />
+      <main id="main-content">
 
       {/* Hero Section */}
       <ParallaxHero className="min-h-screen flex items-center justify-center pt-20">
@@ -221,11 +223,10 @@ const Index = () => {
               <TextReveal key={index} delay={index * 100}>
                 <div className="glass-card border border-border/40 shadow-lg rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 h-full flex flex-col">
                   <div className="relative aspect-video overflow-hidden">
-                    <img
-                      src={solution.image.src}
+                    <Image
+                      src={solution.image}
                       alt={`${solution.title} by Relicomp Elevators`}
-                      width={solution.image.width}
-                      height={solution.image.height}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="h-full w-full object-cover"
                       loading="lazy"
                     />
@@ -281,11 +282,10 @@ const Index = () => {
               <TextReveal key={index} delay={index * 100}>
                 <div className="glass-card border border-border/40 shadow-lg rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 h-full flex flex-col">
                   <div className="relative aspect-square overflow-hidden">
-                    <img
-                      src={project.image.src}
+                    <Image
+                      src={project.image}
                       alt={`${project.title} in ${project.location} by Relicomp Elevators`}
-                      width={project.image.width}
-                      height={project.image.height}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="h-full w-full object-cover"
                       loading="lazy"
                     />
@@ -358,6 +358,7 @@ const Index = () => {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

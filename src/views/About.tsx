@@ -153,7 +153,7 @@ const About = () => {
     <div className="flex min-h-screen flex-col bg-background">
       <Header />
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero innerClassName="pb-12 sm:pb-14">
           <PageBreadcrumbs
             items={[
@@ -402,7 +402,7 @@ const About = () => {
             <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl md:text-4xl">
               Ready to work with us?
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground/90 sm:text-base">
+            <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground sm:text-base">
               Explore products, review projects, or speak with our team for a
               survey-led recommendation.
             </p>

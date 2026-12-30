@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "About Us: Elevator Manufacturer",
   description:
-    "Relicomp Elevators Pvt. Ltd: elevator manufacturer in Bangalore with a Magadi factory, 16+ years and 600+ installs across Karnataka & Tamil Nadu.",
+    "Relicomp Elevators: Bangalore elevator manufacturer with a Magadi factory. 16+ years, 600+ installs in Karnataka & Tamil Nadu.",
   path: "/about",
 });
 

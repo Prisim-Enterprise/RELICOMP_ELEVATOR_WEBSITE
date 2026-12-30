@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
   return buildStaticPageMetadata({
     title: "Elevator Solutions by Industry",
     description:
-      "Elevators for apartments, offices, hospitals, hotels, and warehouses. Relicomp industry solutions with product links, planning notes, and free consultation.",
+      "Elevators for apartments, offices, hospitals, hotels and warehouses. Product guidance, planning notes and a free consultation.",
     path: "/industries",
   });
 }
@@ -50,7 +50,7 @@ export default function IndustriesHubPage() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={[

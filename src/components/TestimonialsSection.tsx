@@ -55,6 +55,7 @@ function Stars({ rating }: { rating: number }) {
   return (
     <div
       className="flex items-center gap-0.5"
+      role="img"
       aria-label={`${rating} out of 5 stars`}
     >
       {Array.from({ length: 5 }).map((_, i) => (
@@ -126,6 +127,7 @@ function ReviewCard({ t }: { t: Testimonial }) {
         <Stars rating={t.rating} />
         <span
           className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-border bg-white shadow-sm"
+          role="img"
           title="Google review"
           aria-label="Google review"
         >
@@ -326,25 +328,28 @@ export function TestimonialsSection({
             <div className="mt-6 flex items-center justify-center gap-3">
               <CarouselPrevious className="static h-10 w-10 translate-y-0 rounded-full border-border bg-card shadow-sm hover:bg-primary hover:text-primary-foreground" />
               <div
-                className="flex items-center gap-1.5 px-2"
-                role="tablist"
+                className="flex items-center px-2"
+                role="group"
                 aria-label="Review slides"
               >
                 {Array.from({ length: snapCount }).map((_, i) => (
                   <button
                     key={i}
                     type="button"
-                    role="tab"
-                    aria-selected={i === selected}
+                    aria-current={i === selected ? "true" : undefined}
                     aria-label={`Go to review ${i + 1}`}
                     onClick={() => api?.scrollTo(i)}
-                    className={cn(
-                      "h-2 rounded-full transition-all",
-                      i === selected
-                        ? "w-6 bg-primary"
-                        : "w-2 bg-border hover:bg-muted-foreground/40"
-                    )}
-                  />
+                    className="group flex h-6 min-w-6 items-center justify-center"
+                  >
+                    <span
+                      className={cn(
+                        "h-2 rounded-full transition-all",
+                        i === selected
+                          ? "w-6 bg-primary"
+                          : "w-2 bg-border group-hover:bg-muted-foreground/40"
+                      )}
+                    />
+                  </button>
                 ))}
               </div>
               <CarouselNext className="static h-10 w-10 translate-y-0 rounded-full border-border bg-card shadow-sm hover:bg-primary hover:text-primary-foreground" />
@@ -365,7 +370,7 @@ export function TestimonialsSection({
                     href={googleUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="View Relicomp Elevators reviews on Google"
+                    aria-label="View on Google: Relicomp Elevators reviews"
                   >
                     <GoogleIcon className="mr-2 h-5 w-5" />
                     View on Google

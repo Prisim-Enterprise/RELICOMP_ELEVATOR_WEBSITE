@@ -273,7 +273,7 @@ export const mrlElevators: ProductPageContent = {
  seo: {
  title: "MRL Elevators: Machine Room Less",
  description:
- "MRL elevators (machine room less lifts) for apartments & mid-rise buildings. What is MRL, MRL vs MR & hydraulic. Relicomp manufacturers. Free survey.",
+ "MRL elevators (machine room less lifts) for apartments & mid-rise buildings. MRL vs MR & hydraulic compared. Free site survey.",
  canonicalPath: "/products/mrl-elevators",
  ogImage: "/og/default.png",
  keywords: [

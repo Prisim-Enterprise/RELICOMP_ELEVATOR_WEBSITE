@@ -60,8 +60,8 @@ export function MediaFrame({
         <Image
           src={src}
           alt={alt}
-          fill
-          className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          {...(typeof src === "string" ? { fill: true } : {})}
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           sizes={sizes}
           priority={priority}
         />

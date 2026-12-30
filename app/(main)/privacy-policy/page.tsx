@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PrivacyPolicy from "@/views/PrivacyPolicy";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildStaticPageMetadata } from "@/lib/seo/metadata";
-import { buildWebPageJsonLd } from "@/lib/seo/jsonld";
+import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from "@/lib/seo/jsonld";
 
 /**
  * This page used to hand-roll its metadata, which cost it three things the rest
@@ -15,13 +15,19 @@ import { buildWebPageJsonLd } from "@/lib/seo/jsonld";
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Privacy Policy",
   description:
-    "How Relicomp Elevators Pvt. Ltd. collects, uses and protects your personal information when you use this website or submit an enquiry.",
+    "How Relicomp Elevators Pvt. Ltd. collects, uses and protects your personal information when you use this site or enquire.",
   path: "/privacy-policy",
 });
 
 export default function PrivacyPolicyPage() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbJsonLd([
+          { name: "Home", href: "/" },
+          { name: "Privacy Policy", href: "/privacy-policy" },
+        ])}
+      />
       <JsonLd
         data={buildWebPageJsonLd({
           path: "/privacy-policy",

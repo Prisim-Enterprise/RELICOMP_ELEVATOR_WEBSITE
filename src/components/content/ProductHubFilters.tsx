@@ -89,9 +89,9 @@ export function ProductHubFilters({ products }: ProductHubFiltersProps) {
                     <Image
                       src={product.image}
                       alt={product.imageAlt}
-                      fill
+                      {...(typeof product.image === "string" ? { fill: true } : {})}
                       className={cn(
-                        "object-cover transition-transform duration-500",
+                        "absolute inset-0 h-full w-full object-cover transition-transform duration-500",
                         live && "group-hover:scale-110"
                       )}
                       sizes="(max-width: 768px) 100vw, 33vw"

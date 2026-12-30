@@ -162,7 +162,7 @@ export const liftModernization: ServicePageContent = {
  seo: {
  title: "Lift Modernization & Retrofit",
  description:
- "Lift modernization and elevator retrofit: controllers, doors, cabins and traction upgrades. Survey-led scope across Bangalore & South India.",
+ "Lift modernization and elevator retrofit: controllers, doors, cabins and traction upgrades across Bangalore & South India.",
  canonicalPath: "/services/lift-modernization",
  ogImage: "/og/default.png",
  keywords: [

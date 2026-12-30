@@ -277,7 +277,7 @@ export const capsuleGlassElevators: ProductPageContent = {
  seo: {
  title: "Capsule Lifts & Glass Elevators",
  description:
- "Capsule lifts and glass elevators for luxury homes and atriums. Capsule lift sizes, cost factors, home panoramic options. Relicomp Bangalore manufacturer.",
+ "Capsule lifts and glass elevators for luxury homes and atriums. Sizes, cost factors and options from a Bangalore manufacturer.",
  canonicalPath: "/products/capsule-glass-elevators",
  ogImage: "/og/default.png",
  keywords: [

@@ -101,7 +101,7 @@ export function ProductsHub() {
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero innerClassName="pb-14">
           <PageBreadcrumbs
             items={[
@@ -310,7 +310,7 @@ export function ProductsHub() {
         <section className="bg-primary py-14 text-primary-foreground">
           <div className="container mx-auto max-w-3xl px-4 text-center">
             <h2 className="text-3xl font-extrabold">Ready to specify?</h2>
-            <p className="mt-3 text-primary-foreground/90">
+            <p className="mt-3 text-primary-foreground">
               Get a survey-led recommendation for your building.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">

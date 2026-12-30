@@ -181,7 +181,7 @@ const Contact = () => {
     <div className="flex min-h-screen flex-col bg-background">
       <Header />
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero innerClassName="pb-10 sm:pb-12">
           <PageBreadcrumbs
             items={[

@@ -284,7 +284,7 @@ export const elevatorInstallationCostIndia: BlogPostContent = {
   seo: {
     title: "Elevator Installation Cost in India",
     description:
-      "Cost of elevator installation explained: labour, civil and electrical scope, access, drive type, and the change orders that inflate totals.",
+      "Cost of elevator installation explained: labour, civil and electrical scope, access, drive type and costly change orders.",
     canonicalPath: "/blog/elevator-installation-cost-india",
     ogImage: "/og/default.png",
     keywords: [

@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { StaticImageData } from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { PageBreadcrumbs } from "@/components/seo/PageBreadcrumbs";
@@ -167,7 +167,7 @@ const Projects = () => {
     <div className="flex min-h-screen flex-col bg-background">
       <Header />
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero innerClassName="pb-12 sm:pb-14">
           <PageBreadcrumbs
             items={[
@@ -280,19 +280,15 @@ const Projects = () => {
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.map((project) => {
                 const style = typeStyles[project.type];
-                const imageSrc =
-                  typeof project.image === "string"
-                    ? project.image
-                    : project.image.src;
                 return (
                   <li key={`${project.title}-${project.location}`}>
                     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/35 hover:shadow-lg">
                       <div className="relative aspect-[16/10] overflow-hidden bg-muted">
-                        <img
-                          src={imageSrc}
+                        <Image
+                          src={project.image}
                           alt={`${project.title} in ${project.location}`}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                          loading="lazy"
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         />
                         <span
                           className={cn(
@@ -396,7 +392,7 @@ const Projects = () => {
             <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl md:text-4xl">
               Start your project with Relicomp
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground/90 sm:text-base">
+            <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground sm:text-base">
               Share floors, city, and elevator type. We will recommend a path and
               arrange a site survey.
             </p>

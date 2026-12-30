@@ -42,7 +42,7 @@ export function ComingSoonPage({ title, module, path }: ComingSoonPageProps) {
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <Header />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <PageHero>
           <PageBreadcrumbs
             items={[

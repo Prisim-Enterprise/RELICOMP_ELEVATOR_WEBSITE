@@ -174,7 +174,7 @@ export const customElevatorManufacturing: ServicePageContent = {
  seo: {
  title: "Custom Elevator Manufacturing",
  description:
- "Lift manufacturers in Bangalore with Magadi factory. Custom elevator manufacturing for home, passenger & goods lifts. Manufacturer-installer. Visit or enquire.",
+ "Lift manufacturers in Bangalore with a Magadi factory. Custom elevator manufacturing for home, passenger & goods lifts.",
  canonicalPath: "/services/custom-elevator-manufacturing",
  ogImage: "/og/default.png",
  keywords: [

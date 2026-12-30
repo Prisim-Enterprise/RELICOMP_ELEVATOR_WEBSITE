@@ -303,7 +303,7 @@ export const tractionElevators: ProductPageContent = {
     seo: {
         title: "Traction Elevators & Passenger Lifts",
         description:
-            "Traction elevators and passenger lifts for apartments, offices and hotels. Sizes, traction vs hydraulic, and manufacturer installation.",
+            "Traction elevators and passenger lifts for apartments, offices and hotels: sizes, traction vs hydraulic, and installation.",
         canonicalPath: "/products/traction-elevators",
         ogImage: "/og/default.png",
         keywords: [

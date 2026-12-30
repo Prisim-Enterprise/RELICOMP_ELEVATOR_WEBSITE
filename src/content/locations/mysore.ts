@@ -162,7 +162,7 @@ export const mysore: LocationPageContent = {
  seo: {
  title: "Elevator Company in Mysore",
  description:
- "Elevator company in Mysore with local branch. Home lifts, passenger elevators, goods lifts, installation & AMC. Madhuvana Layout office. Free survey.",
+ "Elevator company in Mysore with a local branch in Madhuvana Layout. Home, passenger and goods lifts, installation & AMC.",
  canonicalPath: "/locations/mysore",
  ogImage: "/og/default.png",
  keywords: [

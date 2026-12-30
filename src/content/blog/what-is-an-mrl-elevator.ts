@@ -219,7 +219,7 @@ export const whatIsAnMrlElevator: BlogPostContent = {
   seo: {
     title: "What Is an MRL Elevator?",
     description:
-      "An MRL elevator is a traction lift with its gearless machine in the shaft head, so no machine room is needed. Pros, cons and headroom needs.",
+      "An MRL elevator is a traction lift with its gearless machine in the shaft head, so no machine room. Pros, cons and headroom.",
     canonicalPath: "/blog/what-is-an-mrl-elevator",
     ogImage: "/og/default.png",
     keywords: [

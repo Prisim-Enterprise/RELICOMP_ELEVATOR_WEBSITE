@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import TermsOfService from "@/views/TermsOfService";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildStaticPageMetadata } from "@/lib/seo/metadata";
-import { buildWebPageJsonLd } from "@/lib/seo/jsonld";
+import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from "@/lib/seo/jsonld";
 
 /**
  * Routed through the shared metadata builder for the same reason as
@@ -20,6 +20,12 @@ export const metadata: Metadata = buildStaticPageMetadata({
 export default function TermsOfServicePage() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbJsonLd([
+          { name: "Home", href: "/" },
+          { name: "Terms of Service", href: "/terms-of-service" },
+        ])}
+      />
       <JsonLd
         data={buildWebPageJsonLd({
           path: "/terms-of-service",

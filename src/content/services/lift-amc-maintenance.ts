@@ -293,7 +293,7 @@ export const liftAmcMaintenance: ServicePageContent = {
  seo: {
  title: "Lift AMC & Elevator Maintenance",
  description:
- "Lift AMC and elevator maintenance in Bangalore & South India: preventive visits, breakdown support and plan comparison. Request a quote.",
+ "Lift AMC and elevator maintenance in Bangalore & South India: preventive visits, breakdown support and plan comparison.",
  canonicalPath: "/services/lift-amc-maintenance",
  ogImage: "/og/default.png",
  keywords: [

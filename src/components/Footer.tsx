@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Twitter, Youtube } from "lucide-react";
 import relicompLogo from "@/assets/relicomp-logo-white.webp";
@@ -20,11 +21,10 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
-            <img
-              src={relicompLogo.src}
+            <Image
+              src={relicompLogo}
               alt="Relicomp Elevators"
-              width={relicompLogo.width}
-              height={relicompLogo.height}
+              sizes="64px"
               className="mb-6 h-16 w-auto brightness-20"
             />
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
@@ -204,7 +204,7 @@ const Footer = () => {
                 href="https://www.softivum.com"
                 target="_blank"
                 rel="noopener"
-                className="font-semibold text-primary underline-offset-4 transition-colors hover:text-white hover:underline"
+                className="font-semibold text-red-400 underline-offset-4 transition-colors hover:text-white hover:underline"
               >
                 Softivum
               </a>

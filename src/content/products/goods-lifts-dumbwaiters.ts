@@ -315,7 +315,7 @@ export const goodsLiftsDumbwaiters: ProductPageContent = {
  seo: {
  title: "Goods Lifts & Dumbwaiters",
  description:
- "Goods lifts, dumbwaiters and service elevators for hotels, warehouses and industry. Hydraulic options from a Bangalore manufacturer.",
+ "Goods lifts, dumbwaiters and service elevators for hotels, warehouses and industry. Hydraulic options, made in Bangalore.",
  canonicalPath: "/products/goods-lifts-dumbwaiters",
  ogImage: "/og/default.png",
  keywords: [

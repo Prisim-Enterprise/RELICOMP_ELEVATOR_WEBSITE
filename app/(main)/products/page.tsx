@@ -17,7 +17,7 @@ export function generateMetadata(): Metadata {
   return buildStaticPageMetadata({
     title: "Elevator Products & Lift Types",
     description:
-      "Home, hydraulic, MRL, traction, goods and capsule elevators from a Bangalore manufacturer serving Karnataka & Tamil Nadu. Free site survey.",
+      "Home, hydraulic, MRL, traction, goods and capsule elevators from a Bangalore manufacturer. Sizes, options and free site survey.",
     path: "/products",
   });
 }
